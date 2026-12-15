@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" fill="none">
+  <defs>
+    <linearGradient id="introBg" x1="0" y1="0" x2="760" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FDF4FD"/>
+      <stop offset="100%" stop-color="#FBE3F4"/>
+    </linearGradient>
+    <linearGradient id="plumCurve" x1="80" y1="120" x2="640" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#780247"/>
+      <stop offset="100%" stop-color="#E90078"/>
+    </linearGradient>
+    <filter id="openShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#780247" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="600" rx="36" fill="url(#introBg)"/>
+  <circle cx="150" cy="140" r="110" fill="#FDB6E2" fill-opacity="0.32"/>
+  <circle cx="620" cy="470" r="130" fill="#E90078" fill-opacity="0.09"/>
+
+  <!-- Botanical Wreath -->
+  <path d="M120 460C160 320 240 200 380 130" stroke="#780247" stroke-opacity="0.22" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M640 160C600 300 520 410 380 480" stroke="#E90078" stroke-opacity="0.22" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="185" cy="310" rx="30" ry="12" transform="rotate(-40 185 310)" fill="#FDB6E2"/>
+  <ellipse cx="575" cy="285" rx="30" ry="12" transform="rotate(-40 575 285)" fill="#FDB6E2"/>
+  <circle cx="220" cy="245" r="14" fill="#E90078" fill-opacity="0.22"/>
+  <circle cx="538" cy="355" r="16" fill="#780247" fill-opacity="0.16"/>
+
+  <!-- Open Book Spread -->
+  <g filter="url(#openShadow)">
+    <!-- Cover backing -->
+    <rect x="132" y="165" width="496" height="304" rx="18" fill="url(#plumCurve)"/>
+    <!-- Left Page -->
+    <path d="M150 176H376C378 176 380 178 380 180V448C380 450 378 452 376 452H150C148 452 146 450 146 448V180C146 178 148 176 150 176Z" fill="#FFFFFF"/>
+    <!-- Right Page -->
+    <path d="M384 176H610C612 176 614 178 614 180V448C614 450 612 452 610 452H384C382 452 380 450 380 448V180C380 178 382 176 384 176Z" fill="#FDF4FD"/>
+    <!-- Center Spine Crease -->
+    <line x1="380" y1="176" x2="380" y2="452" stroke="#FDB6E2" stroke-width="3"/>
+
+    <!-- Left Page Editorial Illustration -->
+    <circle cx="263" cy="272" r="54" fill="#FDF4FD" stroke="#FDB6E2" stroke-width="1.5"/>
+    <path d="M263 295C263 295 234 277 234 258C234 247.5 242.5 240 252 240C257.5 240 261.2 243 263 246.5C264.8 243 268.5 240 274 240C283.5 240 292 247.5 292 258C292 277 263 295 263 295Z" fill="#E90078"/>
+    <rect x="200" y="352" width="126" height="8" rx="4" fill="#780247" fill-opacity="0.8"/>
+    <rect x="218" y="374" width="90" height="6" rx="3" fill="#780247" fill-opacity="0.25"/>
+    <rect x="230" y="392" width="66" height="6" rx="3" fill="#E90078" fill-opacity="0.3"/>
+
+    <!-- Right Page Text Lines -->
+    <rect x="418" y="218" width="110" height="10" rx="5" fill="#780247"/>
+    <rect x="418" y="248" width="158" height="7" rx="3.5" fill="#301024" fill-opacity="0.22"/>
+    <rect x="418" y="268" width="144" height="7" rx="3.5" fill="#301024" fill-opacity="0.18"/>
+    <rect x="418" y="288" width="152" height="7" rx="3.5" fill="#301024" fill-opacity="0.18"/>
+    <rect x="418" y="308" width="126" height="7" rx="3.5" fill="#301024" fill-opacity="0.18"/>
+    <rect x="418" y="346" width="158" height="7" rx="3.5" fill="#E90078" fill-opacity="0.28"/>
+    <rect x="418" y="366" width="136" height="7" rx="3.5" fill="#301024" fill-opacity="0.18"/>
+    <rect x="418" y="386" width="148" height="7" rx="3.5" fill="#301024" fill-opacity="0.18"/>
+    <!-- Bookmark Ribbon -->
+    <path d="M558 165H584V238L571 226L558 238V165Z" fill="#E90078"/>
+  </g>
+</svg>

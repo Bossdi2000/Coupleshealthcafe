@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="800" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF4FD"/>
+      <stop offset="55%" stop-color="#FCE7F6"/>
+      <stop offset="100%" stop-color="#FDB6E2"/>
+    </linearGradient>
+    <linearGradient id="plumGrad" x1="180" y1="120" x2="540" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#961661"/>
+      <stop offset="50%" stop-color="#780247"/>
+      <stop offset="100%" stop-color="#520031"/>
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="360" y1="210" x2="620" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF3D9E"/>
+      <stop offset="100%" stop-color="#E90078"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDB6E2"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDB6E2"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#780247" flood-opacity="0.18"/>
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#301024" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="640" rx="40" fill="url(#heroBg)"/>
+  <circle cx="640" cy="120" r="140" fill="#FFFFFF" fill-opacity="0.55"/>
+  <circle cx="150" cy="520" r="160" fill="#E90078" fill-opacity="0.08"/>
+
+  <!-- Editorial Arch Frame -->
+  <path d="M160 560V260C160 127.452 267.452 20 400 20C532.548 20 640 127.452 640 260V560H160Z" fill="#FFFFFF" fill-opacity="0.62" stroke="#FDB6E2" stroke-width="2"/>
+
+  <!-- Botanical Accent Behind Books -->
+  <g opacity="0.88">
+    <path d="M560 480C560 360 610 270 675 210" stroke="#780247" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="628" cy="285" rx="28" ry="13" transform="rotate(-35 628 285)" fill="#FDB6E2"/>
+    <ellipse cx="655" cy="240" rx="24" ry="11" transform="rotate(-48 655 240)" fill="#E90078" fill-opacity="0.72"/>
+    <ellipse cx="595" cy="340" rx="32" ry="14" transform="rotate(-22 595 340)" fill="#780247" fill-opacity="0.22"/>
+    <circle cx="675" cy="206" r="10" fill="#E90078"/>
+    <circle cx="675" cy="206" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Primary Hardcover Book (Deep Plum) -->
+  <g filter="url(#softShadow)">
+    <rect x="215" y="135" width="248" height="350" rx="18" fill="url(#plumGrad)"/>
+    <rect x="215" y="135" width="28" height="350" rx="8" fill="#520031"/>
+    <line x1="246" y1="148" x2="246" y2="472" stroke="#FDB6E2" stroke-opacity="0.4" stroke-width="1.5"/>
+    <rect x="266" y="162" width="174" height="296" rx="10" stroke="url(#goldLine)" stroke-opacity="0.55" stroke-width="1.4"/>
+    <!-- Emblem mirroring Couples Health Cafe heart-in-O motif -->
+    <circle cx="353" cy="268" r="46" fill="#FFFFFF" fill-opacity="0.1" stroke="#FDB6E2" stroke-width="1.5"/>
+    <path d="M353 288C353 288 327 272 327 255C327 245.5 334.5 239 343 239C348.2 239 351.8 242 353 245C354.2 242 357.8 239 363 239C371.5 239 379 245.5 379 255C379 272 353 288 353 288Z" fill="#FDB6E2"/>
+    <line x1="304" y1="348" x2="402" y2="348" stroke="#FDB6E2" stroke-width="2" stroke-linecap="round"/>
+    <line x1="322" y1="368" x2="384" y2="368" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+    <line x1="334" y1="388" x2="372" y2="388" stroke="#FDB6E2" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Secondary Overlapping Hardcover Book (Vibrant Pink & Blush) -->
+  <g filter="url(#cardShadow)" transform="rotate(6 490 360)">
+    <rect x="380" y="210" width="210" height="292" rx="16" fill="#FFFFFF" stroke="#FDB6E2" stroke-width="2"/>
+    <rect x="380" y="210" width="24" height="292" rx="6" fill="url(#pinkGrad)"/>
+    <rect x="422" y="236" width="146" height="240" rx="10" fill="#FDF4FD" stroke="#FDB6E2" stroke-width="1.2"/>
+    <circle cx="495" cy="318" r="34" fill="url(#pinkGrad)" fill-opacity="0.14"/>
+    <path d="M495 333C495 333 478 322 478 310.5C478 304 483 299.5 488.8 299.5C492.2 299.5 494.3 301.5 495 303.5C495.7 301.5 497.8 299.5 501.2 299.5C507 299.5 512 304 512 310.5C512 322 495 333 495 333Z" fill="#E90078"/>
+    <line x1="452" y1="382" x2="538" y2="382" stroke="#780247" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="466" y1="400" x2="524" y2="400" stroke="#780247" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Delicate Cafe Cup Accent -->
+  <g filter="url(#cardShadow)">
+    <ellipse cx="222" cy="524" rx="64" ry="18" fill="#FFFFFF" stroke="#FDB6E2" stroke-width="1.5"/>
+    <path d="M180 472H264V496C264 514 246 526 222 526C198 526 180 514 180 496V472Z" fill="#FFFFFF" stroke="#FDB6E2" stroke-width="1.5"/>
+    <path d="M264 480C276 480 282 488 282 496C282 504 276 510 264 510" stroke="#780247" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="222" cy="472" rx="42" ry="9" fill="#FDB6E2" fill-opacity="0.55"/>
+    <path d="M208 450C204 440 212 432 208 422" stroke="#E90078" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+    <path d="M232 452C228 441 236 433 232 421" stroke="#780247" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
